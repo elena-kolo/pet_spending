@@ -1,7 +1,8 @@
 ﻿# Project-specific
-data/
+# Ignore processed data (it can be rebuilt from the code), but keep raw BLS files (public domain)
+data/*
+!data/raw/
 articles/
-US consumer expenditures/
 .env
 .DS_Store
 
