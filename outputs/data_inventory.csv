@@ -1,0 +1,41 @@
+folder,Series Id,Item,Demographics,Characteristics,Years,n_year_rows
+0 PETS,CXUPETSLB0101M,Pets,Quintiles of income before taxes,All Consumer Units,2015 to 2025,11
+0 PETS,CXUPETSLB0102M,Pets,Quintiles of income before taxes,Lowest 20 percent income quintile,2015 to 2025,11
+0 PETS,CXUPETSLB0103M,Pets,Quintiles of income before taxes,Second 20 percent income quintile,2015 to 2025,11
+0 PETS,CXUPETSLB0104M,Pets,Quintiles of income before taxes,Third 20 percent income quintile,2015 to 2025,11
+0 PETS,CXUPETSLB0105M,Pets,Quintiles of income before taxes,Fourth 20 percent income quintile,2015 to 2025,11
+0 PETS,CXUPETSLB0106M,Pets,Quintiles of income before taxes,Highest 20 percent income quintile,2015 to 2025,11
+Break downs\Composition of consumer unit,CXUPETSLB0603M,Pets,Composition of consumer unit,Married couple only consumer units,2015 to 2025,11
+Break downs\Composition of consumer unit,CXUPETSLB0604M,Pets,Composition of consumer unit,Total married couple with children cons. units,2015 to 2025,11
+Break downs\Composition of consumer unit,CXUPETSLB0609M,Pets,Composition of consumer unit,"One parent, at least one child under 18",2015 to 2025,11
+Break downs\Composition of consumer unit,CXUPETSLB0610M,Pets,Composition of consumer unit,Single person and other consumer units,2015 to 2025,11
+Break downs\Income after taxes,CXUINCAFTTXLB0101M,Income after taxes,Quintiles of income before taxes,All Consumer Units,2013 to 2023,11
+Break downs\Selected age of reference person,CXUPETSLB2101M,Pets,Selected age of reference person,All Consumer Units,2015 to 2025,11
+Break downs\Selected age of reference person,CXUPETSLB2102M,Pets,Selected age of reference person,Under 30 years,2015 to 2025,11
+Break downs\Selected age of reference person,CXUPETSLB2103M,Pets,Selected age of reference person,30 and older,2015 to 2025,11
+Break downs\Total average annual expenditures,CXUTOTALEXPLB0101M,Average annual expenditures,Quintiles of income before taxes,All Consumer Units,2015 to 2025,11
+Categories\Entertainment,CXU610320LB0101M,"Pet purchase, supplies, and medicine",Quintiles of income before taxes,All Consumer Units,2015 to 2025,11
+Categories\Entertainment,CXU610320LB0102M,"Pet purchase, supplies, and medicine",Quintiles of income before taxes,Lowest 20 percent income quintile,2015 to 2025,11
+Categories\Entertainment,CXU610320LB0103M,"Pet purchase, supplies, and medicine",Quintiles of income before taxes,Second 20 percent income quintile,2015 to 2025,11
+Categories\Entertainment,CXU610320LB0104M,"Pet purchase, supplies, and medicine",Quintiles of income before taxes,Third 20 percent income quintile,2015 to 2025,11
+Categories\Entertainment,CXU610320LB0105M,"Pet purchase, supplies, and medicine",Quintiles of income before taxes,Fourth 20 percent income quintile,2015 to 2025,11
+Categories\Entertainment,CXU610320LB0106M,"Pet purchase, supplies, and medicine",Quintiles of income before taxes,Highest 20 percent income quintile,2015 to 2025,11
+Categories\Entertainment,CXUENTRTAINLB2101M,Entertainment,Selected age of reference person,All Consumer Units,2015 to 2025,11
+Categories\Pet food,CXU610310LB0101M,Pet food,Quintiles of income before taxes,All Consumer Units,2015 to 2025,11
+Categories\Pet food,CXU610310LB0102M,Pet food,Quintiles of income before taxes,Lowest 20 percent income quintile,2015 to 2025,11
+Categories\Pet food,CXU610310LB0103M,Pet food,Quintiles of income before taxes,Second 20 percent income quintile,2015 to 2025,11
+Categories\Pet food,CXU610310LB0104M,Pet food,Quintiles of income before taxes,Third 20 percent income quintile,2015 to 2025,11
+Categories\Pet food,CXU610310LB0105M,Pet food,Quintiles of income before taxes,Fourth 20 percent income quintile,2015 to 2025,11
+Categories\Pet food,CXU610310LB0106M,Pet food,Quintiles of income before taxes,Highest 20 percent income quintile,2015 to 2025,11
+Categories\Pet services,CXU620410LB0101M,Pet services,Quintiles of income before taxes,All Consumer Units,2015 to 2025,11
+Categories\Pet services,CXU620410LB0102M,Pet services,Quintiles of income before taxes,Lowest 20 percent income quintile,2015 to 2025,11
+Categories\Pet services,CXU620410LB0103M,Pet services,Quintiles of income before taxes,Second 20 percent income quintile,2015 to 2025,11
+Categories\Pet services,CXU620410LB0104M,Pet services,Quintiles of income before taxes,Third 20 percent income quintile,2015 to 2025,11
+Categories\Pet services,CXU620410LB0105M,Pet services,Quintiles of income before taxes,Fourth 20 percent income quintile,2015 to 2025,11
+Categories\Pet services,CXU620410LB0106M,Pet services,Quintiles of income before taxes,Highest 20 percent income quintile,2015 to 2025,11
+Categories\Vet services,CXU620420LB0101M,Vet services,Quintiles of income before taxes,All Consumer Units,2015 to 2025,11
+Categories\Vet services,CXU620420LB0102M,Vet services,Quintiles of income before taxes,Lowest 20 percent income quintile,2015 to 2025,11
+Categories\Vet services,CXU620420LB0103M,Vet services,Quintiles of income before taxes,Second 20 percent income quintile,2015 to 2025,11
+Categories\Vet services,CXU620420LB0104M,Vet services,Quintiles of income before taxes,Third 20 percent income quintile,2015 to 2025,11
+Categories\Vet services,CXU620420LB0105M,Vet services,Quintiles of income before taxes,Fourth 20 percent income quintile,2015 to 2025,11
+Categories\Vet services,CXU620420LB0106M,Vet services,Quintiles of income before taxes,Highest 20 percent income quintile,2015 to 2025,11
