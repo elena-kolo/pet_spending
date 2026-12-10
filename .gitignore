@@ -1,4 +1,4 @@
-﻿# Project-specific
+# Project-specific
 # Ignore processed data (it can be rebuilt from the code), but keep raw BLS files (public domain)
 data/*
 !data/raw/
@@ -50,3 +50,6 @@ ehthumbs_vista.db
 [Dd]esktop.ini
 $RECYCLE.BIN/
 *.lnk
+
+# Other raw data (source and license not confirmed)
+data/raw/Other/Pet spendings_GDP_per_capita_per country.xlsx
