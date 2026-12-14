@@ -4,11 +4,12 @@ Analysis of how much US households spend on pets, which categories drive the gro
 
 ## Business Context
 
-Pet spending is often described as a "resilient" consumer category. This project checks that claim with official data. It asks three questions:
+Pet spending is often described as a "resilient" consumer category. This project checks that claim with official data. It asks the following questions:
 
 - Does pet spending grow faster than general prices, total spending, and income?
 - Which subcategories drive the growth?
 - Does the growth come from more buyers or from higher spend per buyer?
+- How much of its budget does a pet-owning household spend on pets?
 
 **Audience:** pet-industry analysts, product and category teams, and anyone who plans pricing or assortment in pet food, vet services, or pet supplies.
 
@@ -31,12 +32,13 @@ All further figures are **real**: they are adjusted for inflation with CPI-U and
 
 **2. Per pet-owning household**
 
-Averages in block 1 include households without pets. Here, spending is divided by the share of households that own a pet (APPA survey, 2015/16 and 2024/25 used for 2015 and 2025).
+Averages in block 1 include households without pets. Here, spending is divided by the share of households that own a pet (APPA survey, 2015/16 and 2024/25 used for 2015 and 2025). The result is then compared with total expenditures.
 - Real spending on pets per average CU (owners and non-owners) grew +39%.
 - Real spending per pet-owning CU grew +27%.
 - The share of CUs with a pet grew +9% (65% → 71%).
 - Growth factors multiply: 1.390 (per CU) = 1.092 (more owners) × 1.273 (higher spending per owner).
 - As a rough estimate, about 12 percentage points of the 39% growth per CU come from more CUs owning a pet. The rest comes from higher spending per owner.
+- Estimated budget share of Pets for a pet-owning CU rose from 1.45% to 1.71% (+18%), about $17 per $1,000 in 2025. The all-CU average (block 1) is lower, because it includes households without pet (this assumes that owners have the same total expenditures as the average CU).
 
 **Conclusion:** growth comes from both sides, but mostly from higher spending per owner. The next blocks show which categories drive it.
 
@@ -128,7 +130,7 @@ Raw and processed data (`data/`) are not tracked. Notebook 01 builds `data/proce
 3. **Subcategories.** Calculated real growth with 95% intervals for four categories, each category's contribution to the total increase, and the structure of Pets spending by year. Contributions and shares are descriptive, without intervals.
 4. **Breadth and depth.** Split average spend per CU into the share of reporting CUs (breadth) and spend per reporting CU (depth). Brought annual estimates to the period of `Percent Reporting` (weekly: ÷52, quarterly: ÷4). Weekly and quarterly categories are analyzed separately.
 5. **Vet price check.** Re-deflated vet spending with the CPI for veterinarian services (series `CUUR0000SS62054`) instead of the all-items CPI-U. Compared growth with and without the vet-specific price effect.
-6. **Per pet-owning household.** Divided real Pets spending by the share of CUs that own a pet (APPA, 2015/16 and 2024/25). Split growth into "more owners" and "higher spending per owner" with multiplicative factors, and tested sensitivity with a ±3 pp band on the owner share.
+6. **Per pet-owning household.** Divided real Pets spending by the share of CUs that own a pet (APPA, 2015/16 and 2024/25). Split growth into "more owners" and "higher spending per owner" with multiplicative factors. Divided spending per owner by real total expenditures per CU to estimate the budget share of an owner, assuming owners' total expenditures equal the average CU.
 
 ## Limitations
 
@@ -142,7 +144,9 @@ Raw and processed data (`data/`) are not tracked. Notebook 01 builds `data/proce
 - CPI-U for 2025 uses 11 months (October is missing).
 - 2020 data collection was affected by the pandemic.
 - The data show where the growth is, not why.
-- Owner share (APPA) comes from an online survey and has no standard error. The ±3 pp band is a sensitivity assumption, not a confidence interval.
+- Owner share (APPA) comes from an online survey and has no standard error published. No sensitivity test was done.
+- The budget share of a pet-owning CU assumes that owners' total expenditures equal the average CU. If owners spend more in total, the true share is lower. This cannot be tested with the published tables.
+- Per-owner values and budget shares have no confidence intervals. BLS sampling error is not carried through.
 
 ## Project Materials
 
@@ -151,6 +155,7 @@ Raw and processed data (`data/`) are not tracked. Notebook 01 builds `data/proce
 - [`notebooks/03_pet_spending_per_owner.ipynb`](notebooks/03_pet_spending_per_owner.ipynb): spending per pet-owning household
 - [`outputs/tables/`](outputs/tables): result tables (`pets_all.csv`, `pets_analysis_table.csv`)
 - [`outputs/tables/pets_all_column_dictionary.csv`](outputs/tables/pets_all_column_dictionary.csv): column dictionary for `pets_all.csv`
+- [`outputs/tables/`](outputs/tables): result tables (`pets_all.csv`, `pets_analysis_table.csv`, `pets_per_owner_table.csv`)
 - [`outputs/figures/`](outputs/figures): charts
 - [`outputs/data_inventory.csv`](outputs/data_inventory.csv): inventory of data sources
 
@@ -164,7 +169,7 @@ Python (pandas, numpy, matplotlib, seaborn), Jupyter, openpyxl, Git/GitHub, VS C
 2. Activate it and install dependencies: `pip install -r requirements.txt`
 3. Download the BLS files listed in the Data table and save them to the local paths shown there (`data/raw/`).
 4. Run notebook 01 (it creates `data/processed/`), then notebook 02.
-5. Notebook 03 needs the APPA file (see the Data table). It is not included in the repository. Without it, you can still use the saved results in `outputs/tables/pets_all.csv`.
+5. Notebook 03 needs the APPA file (see the Data table). It is not included in the repository. Without it, you can still use the saved results in `outputs/tables/pets_all.csv` and `outputs/tables/pets_per_owner_table.csv`.
 
 Raw BLS data are public. APPA figures come from Statista and may require your own access.
 
