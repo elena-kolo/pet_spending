@@ -54,3 +54,10 @@ $RECYCLE.BIN/
 # Other raw data (source and license not confirmed)
 data/raw/Other/Pet spendings_GDP_per_capita_per country.xlsx
 data/raw/Other/household_penetration_rate_for_pet-ownership_in_the_united_states_from_1988_to_2025.xlsx
+# Personal / work-in-progress files (not for GitHub)
+notebooks/plots.ipynb
+outputs/figures/growth_decomposition.png
+outputs/figures/real_change_vs_2015.png
+
+# Russian-language reports folder (all contents, current and future)
+reports/RUS/
